@@ -125,7 +125,7 @@ cloud_lab_stack: "Kaggle (GPU/TPU) -> INT8 ONNX -> Hugging Face Spaces"
 | **[SKILL-FORGE AI](https://dhanesh686-m-skill-forge.static.hf.space) (`Job Board + ATS Suite`)** | Full-Stack / AI | **Agile / Scrum:** RBAC Candidate/Recruiter/Admin consoles + Semantic ATS Matcher + FastAPI OTP Auth (with Forgot Password) &amp; Event-Driven SMTP Mail Server | [Live Demo](https://dhanesh686-m-skill-forge.static.hf.space) |
 | **[CIPHER-CHAT](https://dhanesh686-m-cipher-chat.static.hf.space) (`Secure Chat E2EE`)** | Cryptography | **Agile:** WebCrypto RSA-OAEP-2048 + AES-256-GCM + Safety Numbers + Disappearing TTL + WebRTC P2P &amp; FastAPI Zero-Knowledge Relay | [Live Demo](https://dhanesh686-m-cipher-chat.static.hf.space) |
 | **Secure File Sharing (`ZK-STEGANO`)** | Cryptography | Flask + Fernet per-file keys + expiry limits *(upgrading to WebCrypto + Post-Quantum P2P)* | Active / Upgrading |
-| **Automated Pen-Testing &amp; Recon Suite** | Cybersecurity | Python GUI automating Nmap, Nikto, Metasploit &amp; downloadable vulnerability reports | Completed |
+| **[Automated Pen-Testing &amp; Audit Suite (`VAPT-COPILOT`)](https://dhanesh686-m-vapt-copilot.static.hf.space)** | Cybersecurity | **Iterative DevSecOps:** OWASP HTTP Header Analyzer + Multi-Language SAST CWE Linter + Nmap Output Risk Scorer + Markdown Audit Reports | [Live Demo](https://dhanesh686-m-vapt-copilot.static.hf.space) |
 | **Ghost-Firmware Lab (`N1`)** | Embedded Security | QEMU ARM64 + Virtual CAN-FD Bus + Transformer Syscall Anomaly Detector on HF Spaces | Roadmap |
 
 ---
