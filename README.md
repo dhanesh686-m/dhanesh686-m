@@ -128,6 +128,7 @@ cloud_lab_stack: "Kaggle (GPU/TPU) -> INT8 ONNX -> Hugging Face Spaces"
 | **[MERKLE-SENTINEL (`Banking Ledger`)](https://dhanesh686-m-merkle-sentinel.static.hf.space)** | FinTech / Security | **Agile / Scrum:** Double-Entry Transactional Banking + Merkle-Tree Audit Verification + RBAC + Idempotent Bill Payments | [Live Demo](https://dhanesh686-m-merkle-sentinel.static.hf.space) |
 | **[Automated Pen-Testing &amp; Audit Suite (`VAPT-COPILOT`)](https://dhanesh686-m-vapt-copilot.static.hf.space)** | Cybersecurity | **Iterative DevSecOps:** OWASP HTTP Header Analyzer + Multi-Language SAST CWE Linter + Nmap Output Risk Scorer + Markdown Audit Reports | [Live Demo](https://dhanesh686-m-vapt-copilot.static.hf.space) |
 | **[Ghost-Firmware Lab (`N1`)](https://dhanesh686-m-ghost-firmware.static.hf.space)** | Embedded Security | **V-Model:** Virtual RK3568 ARM64 &amp; CAN-FD Oscilloscope Twin + Anomaly AI + Firmware Shannon Entropy Analyzer | [Live Demo](https://dhanesh686-m-ghost-firmware.static.hf.space) |
+| **[DECEPTIONNET (`N2`)](https://dhanesh686-m-deceptionnet.static.hf.space)** | Autonomous Defense | **Iterative DevSecOps:** Three.js 3D Cyber-Globe + Interactive AI Decoy Shell + MITRE ATT&amp;CK Classifier + Auto `nftables` Rule Synthesizer | [Live Demo](https://dhanesh686-m-deceptionnet.static.hf.space) |
 
 ---
 
